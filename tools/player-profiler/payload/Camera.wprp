@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WindowsPerformanceRecorder Version="1.0" Author="Anthology">
+  <Profiles>
+    <SystemCollector Id="CameraSystem" Name="Anthology Camera System">
+      <BufferSize Value="1024"/><Buffers Value="64"/>
+    </SystemCollector>
+    <EventCollector Id="CameraFrames" Name="Anthology Camera Frames">
+      <BufferSize Value="64"/><Buffers Value="64"/>
+    </EventCollector>
+    <SystemProvider Id="CameraKernel">
+      <Keywords>
+        <Keyword Value="CpuConfig"/><Keyword Value="ProcessThread"/>
+        <Keyword Value="Loader"/><Keyword Value="SampledProfile"/>
+        <Keyword Value="CSwitch"/><Keyword Value="DiskIO"/>
+        <Keyword Value="DiskIOInit"/><Keyword Value="HardFaults"/>
+      </Keywords>
+      <Stacks>
+        <Stack Value="SampledProfile"/><Stack Value="HardFault"/><Stack Value="DiskReadInit"/>
+      </Stacks>
+    </SystemProvider>
+    <EventProvider Id="CameraDXGI" Name="Microsoft-Windows-DXGI" Level="5">
+      <Keywords><Keyword Value="0x2"/></Keywords>
+    </EventProvider>
+    <EventProvider Id="CameraMarkers" Name="Microsoft-Windows-Performance-Recorder-Control" Level="5">
+      <Keywords><Keyword Value="0x10000"/></Keywords>
+    </EventProvider>
+    <Profile Id="Camera.Verbose.File" Name="Camera" Description="CPU stacks, disk IO, hard faults, DXGI and phase markers" LoggingMode="File" DetailLevel="Verbose">
+      <Collectors>
+        <SystemCollectorId Value="CameraSystem"><SystemProviderId Value="CameraKernel"/></SystemCollectorId>
+        <EventCollectorId Value="CameraFrames"><EventProviders><EventProviderId Value="CameraDXGI"/><EventProviderId Value="CameraMarkers"/></EventProviders></EventCollectorId>
+      </Collectors>
+    </Profile>
+  </Profiles>
+</WindowsPerformanceRecorder>

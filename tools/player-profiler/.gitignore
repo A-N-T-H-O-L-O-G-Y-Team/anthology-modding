@@ -1,0 +1,6 @@
+/payload/tools/PresentMon.exe
+/payload/Reports/
+/tests/collector fixture/
+/profiler test */
+__pycache__/
+*.etl

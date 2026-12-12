@@ -8,6 +8,14 @@
 
 **[Предложить аддон](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-modding/issues/new?template=addon.yml)**　·　**[Задать вопрос](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-modding/discussions)**　·　**[Сообщить об ошибке](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-modding/issues/new?template=bug.yml)**
 
+## Скачать инструменты
+
+**[Набор модмейкера](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-modding/releases/tag/tools-2026.12.12)** — шаблон с упаковщиком ZIP, готовый пример для MO2, справочник Lua и документация по DXML и шейдерам.
+
+**[Anthology Player Profiler](tools/player-profiler/README.md)** — запись и анализ фризов на Windows. [Готовый архив](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-modding/releases/tag/tools-2026.12.12) распаковывается отдельно от игры.
+
+[Справочник Lua и DXML](reference/README.md) · [Исходники движка с SDK и Optick](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-engine/releases/tag/sources-2026.12.12) · [Проверки MO2](https://github.com/A-N-T-H-O-L-O-G-Y-Team/anthology-launcher/tree/main/tests)
+
 ## Выберите задачу
 
 | Мне нужно | Материал | Результат |

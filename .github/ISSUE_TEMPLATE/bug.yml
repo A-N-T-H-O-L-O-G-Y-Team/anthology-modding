@@ -1,0 +1,58 @@
+name: Сообщить об ошибке
+description: Опишите проблему с движком, кооперативом, лаунчером или аддоном.
+title: '[Ошибка] '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: Заявка будет открытой. Скройте личные пути, адреса, ключи и данные учётных записей.
+- type: dropdown
+  id: component
+  attributes:
+    label: Где возникла ошибка
+    description: Выберите основной компонент.
+    options:
+    - Движок
+    - Кооператив
+    - Лаунчер
+    - Профили MO2
+    - Установка аддона
+    - Сборка или документация
+  validations:
+    required: true
+- type: input
+  id: versions
+  attributes:
+    label: Версии и окружение
+    description: Сборка, лаунчер, Windows или Linux, профиль, рендер и дополнительные моды.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Как повторить
+    description: Действия по порядку. Для кооператива укажите отдельно хоста и клиента.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Ожидаемый результат
+    description: Что должно было произойти?
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Фактический результат
+    description: Что произошло и как часто это повторяется?
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Лог и иллюстрации
+    description: Приложите только нужный фрагмент без персональных данных.
+  validations:
+    required: false

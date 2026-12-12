@@ -1,0 +1,65 @@
+name: Предложить аддон
+description: Предложите свою работу или адаптацию для библиотеки A.N.T.H.O.L.O.G.Y.
+title: '[Аддон] '
+labels:
+- addon
+body:
+- type: markdown
+  attributes:
+    value: Заявка будет открытой. Скройте личные пути, адреса, ключи и данные учётных записей.
+- type: input
+  id: project
+  attributes:
+    label: Название и версия
+    description: Например, Anthology Hello 1.0.0
+  validations:
+    required: true
+- type: textarea
+  id: credits
+  attributes:
+    label: Авторы и разрешения
+    description: Укажите оригинал, авторов адаптации, ссылку на лицензию или разрешение на распространение.
+  validations:
+    required: true
+- type: textarea
+  id: summary
+  attributes:
+    label: Что изменится в игре
+    description: Что увидит игрок и как проверить результат?
+  validations:
+    required: true
+- type: input
+  id: package
+  attributes:
+    label: Ссылка на выпуск
+    description: Нужен постоянный адрес страницы конкретного выпуска с архивом.
+  validations:
+    required: true
+- type: input
+  id: digest
+  attributes:
+    label: SHA-256 архива
+    description: 64 шестнадцатеричных символа. Для PowerShell используйте Get-FileHash.
+  validations:
+    required: true
+- type: textarea
+  id: compatibility
+  attributes:
+    label: Совместимость
+    description: Версия сборки, профиль, зависимости, приоритеты, конфликты, условия удаления и необходимость новой игры.
+  validations:
+    required: true
+- type: textarea
+  id: tested
+  attributes:
+    label: Что проверено
+    description: Укажите режим и шаги проверки установки, запуска и отключения.
+  validations:
+    required: true
+- type: textarea
+  id: media
+  attributes:
+    label: Иллюстрации и исходники
+    description: Ссылки на код, скриншоты или видео, если есть.
+  validations:
+    required: false
